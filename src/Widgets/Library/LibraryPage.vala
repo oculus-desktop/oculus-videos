@@ -54,7 +54,7 @@ public class Audience.LibraryPage : Adw.NavigationPage {
             single_click_activate = true,
             valign = Gtk.Align.START
         };
-        view_movies.add_css_class (Granite.STYLE_CLASS_BACKGROUND);
+        view_movies.add_css_class ("background");
 
         scrolled_window = new Gtk.ScrolledWindow () {
             hexpand = true,

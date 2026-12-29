@@ -42,7 +42,7 @@ public class Audience.LibraryItem : Gtk.Box {
         var move_to_trash = new Gtk.Button () {
             child = new Gtk.Label (_("Move to Trash")) { halign = START }
         };
-        move_to_trash.add_css_class (Granite.STYLE_CLASS_MENUITEM);
+        move_to_trash.add_css_class ("menuitem");
 
         var context_menu_box = new Gtk.Box (VERTICAL, 0);
         context_menu_box.append (move_to_trash);
@@ -53,7 +53,7 @@ public class Audience.LibraryItem : Gtk.Box {
             has_arrow = false,
             position = BOTTOM
         };
-        context_menu.add_css_class (Granite.STYLE_CLASS_MENU);
+        context_menu.add_css_class ("menu");
         context_menu.set_parent (this);
 
         title_label = new Gtk.Label ("");
@@ -67,7 +67,7 @@ public class Audience.LibraryItem : Gtk.Box {
             var new_cover = new Gtk.Button () {
                 child = new Gtk.Label (_("Set Artwork")) { halign = START }
             };
-            new_cover.add_css_class (Granite.STYLE_CLASS_MENUITEM);
+            new_cover.add_css_class ("menuitem");
             context_menu_box.append (new Gtk.Separator (HORIZONTAL));
             context_menu_box.append (new_cover);
 
@@ -94,8 +94,8 @@ public class Audience.LibraryItem : Gtk.Box {
                 valign = CENTER,
                 overflow = HIDDEN
             };
-            spinner_stack.add_css_class (Granite.STYLE_CLASS_CARD);
-            spinner_stack.add_css_class (Granite.STYLE_CLASS_ROUNDED);
+            spinner_stack.add_css_class ("card");
+            spinner_stack.add_css_class ("rounded");
             spinner_stack.add_named (spinner, "spinner");
             spinner_stack.add_named (poster, "poster");
 

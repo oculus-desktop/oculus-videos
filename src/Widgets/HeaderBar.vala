@@ -28,7 +28,7 @@ public class Audience.HeaderBar : Gtk.Box {
             action_name = Window.ACTION_PREFIX + Window.ACTION_BACK,
             valign = Gtk.Align.CENTER
         };
-        navigation_button.get_style_context ().add_class (Granite.STYLE_CLASS_BACK_BUTTON);
+        navigation_button.get_style_context ().add_class ("back-button");
 
         unfullscreen_button = new Gtk.Button.from_icon_name ("view-restore-symbolic") {
             visible = false,
@@ -36,7 +36,7 @@ public class Audience.HeaderBar : Gtk.Box {
         };
 
         var title_label = new Gtk.Label ("");
-        title_label.add_css_class (Granite.STYLE_CLASS_TITLE_LABEL);
+        title_label.add_css_class ("title");
 
         header_bar = new Gtk.HeaderBar () {
             show_title_buttons = true,
@@ -45,7 +45,7 @@ public class Audience.HeaderBar : Gtk.Box {
         };
         header_bar.pack_start (navigation_button);
         header_bar.pack_end (unfullscreen_button);
-        header_bar.add_css_class (Granite.STYLE_CLASS_FLAT);
+        header_bar.add_css_class ("flat");
 
         append (header_bar);
 

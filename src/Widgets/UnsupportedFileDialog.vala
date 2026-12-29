@@ -34,7 +34,7 @@ public class Audience.UnsupportedFileDialog : Granite.MessageDialog {
 
     construct {
         var play_anyway_button = add_button (_("Play Anyway"), Gtk.ResponseType.ACCEPT);
-        play_anyway_button.add_css_class (Granite.STYLE_CLASS_DESTRUCTIVE_ACTION);
+        play_anyway_button.add_css_class ("destructive-action");
 
         var error_text = _("Unable to play file at: %s\nThe file is not a video (\"%s\").").printf (
             uri,
