@@ -43,7 +43,7 @@ public class Audience.Widgets.PlaylistItem : Gtk.ListBoxRow {
         };
 
         var box = new Gtk.Box (Gtk.Orientation.HORIZONTAL, 6);
-        box.add_css_class (Granite.STYLE_CLASS_MENUITEM);
+        box.add_css_class ("menuitem");
         box.append (play_revealer);
         box.append (track_name_label);
 

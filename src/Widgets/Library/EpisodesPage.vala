@@ -54,7 +54,7 @@ public class Audience.EpisodesPage : Adw.NavigationPage {
             margin_end = 0,
             valign = Gtk.Align.START
         };
-        poster.add_css_class (Granite.STYLE_CLASS_CARD);
+        poster.add_css_class ("card");
 
         filter_model = new Gtk.FilterListModel (null, new Gtk.CustomFilter (episodes_filter_func));
         var selection_model = new Gtk.NoSelection (filter_model);
@@ -69,7 +69,7 @@ public class Audience.EpisodesPage : Adw.NavigationPage {
             single_click_activate = true,
             valign = Gtk.Align.START
         };
-        view_episodes.add_css_class (Granite.STYLE_CLASS_BACKGROUND);
+        view_episodes.add_css_class ("background");
 
         var scrolled_window = new Gtk.ScrolledWindow () {
             hexpand = true,

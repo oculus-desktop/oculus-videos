@@ -36,7 +36,7 @@ public class Audience.WelcomePage : Adw.NavigationPage {
         var box = new Gtk.Box (VERTICAL, 0);
         box.append (new HeaderBar ());
         box.append (placeholder);
-        box.add_css_class (Granite.STYLE_CLASS_VIEW);
+        box.add_css_class ("view");
 
         child = box;
         title = _("Home");

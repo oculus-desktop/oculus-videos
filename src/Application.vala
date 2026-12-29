@@ -64,21 +64,6 @@ namespace Audience {
             base.startup ();
 
             Granite.init ();
-
-            unowned var granite_settings = Granite.Settings.get_default ();
-            unowned var gtk_settings = Gtk.Settings.get_default ();
-
-            gtk_settings.gtk_icon_theme_name = "elementary";
-
-            if (!gtk_settings.gtk_theme_name.has_prefix ("io.elementary")) {
-                gtk_settings.gtk_theme_name = "io.elementary.stylesheet.blueberry";
-            }
-
-            granite_settings.notify["prefers-color-scheme"].connect (() =>
-                gtk_settings.gtk_application_prefer_dark_theme = granite_settings.prefers_color_scheme == DARK
-            );
-
-            gtk_settings.gtk_application_prefer_dark_theme = granite_settings.prefers_color_scheme == DARK;
         }
 
         public override void activate () {
@@ -115,8 +100,6 @@ namespace Audience {
                 mainwindow.application = this;
                 mainwindow.title = _("Videos");
             }
-
-            mainwindow.present ();
         }
 
         public string get_cache_directory () {
